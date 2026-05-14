@@ -17,7 +17,7 @@
     }
   },
   "backend": {
-    "imageid": "docker"
+    "imageid": "ubuntu"
   },
   "interface": {
     "layout": "ide"
