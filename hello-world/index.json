@@ -1,0 +1,25 @@
+{
+  "title": "Hello Docker — Validação do Pipeline",
+  "description": "Cenário de teste para validar a integração KillerCoda + Zero62 Academy.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Rodando seu primeiro container",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "docker"
+  },
+  "interface": {
+    "layout": "ide"
+  }
+}
